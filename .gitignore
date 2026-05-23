@@ -1,0 +1,18 @@
+# Never push scan output to GitHub
+*.enc
+engagement_log.txt
+crawl_state.json
+results.json
+results.jsonl
+urls.txt
+nuclei_targets.txt
+ffuf_wordlist.txt
+js_endpoints.txt
+param_targets.txt
+curl_commands.sh
+predat0r_*/
+crawford_*/
+__pycache__/
+*.pyc
+.env
+*.log
