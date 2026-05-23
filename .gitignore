@@ -1,4 +1,3 @@
-# Never push scan output to GitHub
 *.enc
 engagement_log.txt
 crawl_state.json
